@@ -160,7 +160,10 @@ def main():
         fastq1, fastq2 = args.fastq1, args.fastq2
 
         # Check if FASTQ files are in the output directory
-        if os.path.dirname(fastq1) == args.output and os.path.dirname(fastq2) == args.output:
+        if (
+            os.path.dirname(fastq1) == os.path.dirname(args.output) and
+            os.path.dirname(fastq2) == os.path.dirname(args.output)
+        ):
             print("Step 2: FASTQ files are already in the output directory. Proceeding to the next step.")
             with open(log_file, 'a') as f:
                 f.write("Step 2: FASTQ files are already in the output directory. Proceeding to the next step.\n")
