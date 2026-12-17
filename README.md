@@ -16,6 +16,9 @@ The script requires the following tools to be installed and excutable:
 - `spades.py`
 - `bowtie2`
 
+And the following Python libraries:
+
+- `tqdm`
 
 ## Usage
 To see the usage and options, run:
