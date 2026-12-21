@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+title: "fungal_mtDNA: Fungal Mitochondrial Genome Assembly Workflow"
+message: "If you use this workflow or dataset in your research, please cite the published article below."
+type: software
+version: "1.1.0"
+license: MIT
+repository-code: "https://github.com/msabrysarhan/fungal_mtDNA"
+authors:
+  - family-names: "Sarhan"
+    given-names: "Mohamed S."
+  - family-names: "Abdalrahem"
+    given-names: "Ammar"
+keywords:
+  - fungi
+  - mitochondrial genome
+  - mitogenome
+  - SRA
+  - bioinformatics
+  - de novo assembly
+  - SPAdes
+  - GetOrganelle
+preferred-citation:
+  type: article
+  title: "De novo assembly of complete circular mitochondrial genomes from 2,695 fungal species"
+  authors:
+    - family-names: "Sarhan"
+      given-names: "Mohamed S."
+    - family-names: "Abdalrahem"
+      given-names: "Ammar"
+    - family-names: "Maixner"
+      given-names: "Frank"
+    - family-names: "Fuchsberger"
+      given-names: "Christian"
+  journal: "Scientific Data"
+  volume: 13
+  start: 28
+  year: 2026
+  doi: "10.1038/s41597-025-06447-x"
+  url: "https://doi.org/10.1038/s41597-025-06447-x"

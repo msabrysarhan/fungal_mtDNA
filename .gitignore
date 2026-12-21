@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Pipeline outputs & sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.fastg
+*.gfa
+*_trimmed.html
+*_trimmed.json
+*-run-info.tsv
+*-run-merges.tsv
+log_*.txt
+spades_*/
+getorganelle_*/
+output_directory/

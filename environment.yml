@@ -1,0 +1,12 @@
+name: fungal_mtdna
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.9
+  - fastq-dl
+  - fastp
+  - seqtk
+  - spades
+  - getorganelle
+  - pigz
